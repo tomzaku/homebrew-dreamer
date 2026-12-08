@@ -1,7 +1,10 @@
 # Dreamer Notes for macOS
 
 ```
-brew install --cask tomzaku/dreamer/dreamer-notes
+brew tap tomzaku/dreamer
+brew trust tomzaku/dreamer
+brew install --cask dreamer-notes
 ```
 
-Update with `brew upgrade --cask dreamer-notes`. Needs an Apple Silicon Mac on macOS 14.2 or later.
+Homebrew asks once to trust a tap that isn't its own (`brew trust`). Update with
+`brew upgrade --cask dreamer-notes`. Needs an Apple Silicon Mac on macOS 14.2 or later.
