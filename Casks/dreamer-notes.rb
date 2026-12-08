@@ -21,8 +21,8 @@ cask "dreamer-notes" do
 
   zap trash: [
     "~/Library/Application Support/Dreamer Notes",
+    "~/Library/Caches/site.trile.dreamer.notes",
     "~/Library/Preferences/site.trile.dreamer.notes.plist",
     "~/Library/WebKit/site.trile.dreamer.notes",
-    "~/Library/Caches/site.trile.dreamer.notes",
   ]
 end
