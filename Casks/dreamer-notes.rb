@@ -1,6 +1,6 @@
 cask "dreamer-notes" do
-  version "2026.12.16.4"
-  sha256 "b99c0ab67ee5bd2a271be69bfa719b739b8d4b4cd42fc6a50d0ce4778026b813"
+  version "2026.12.16.5"
+  sha256 "a1b99d06b0ad77d2a93fdf7d7b090fe7a55ff8e54e61f3cafbd85b0c04cac84f"
 
   url "https://github.com/tomzaku/homebrew-dreamer/releases/download/v#{version}/Dreamer-Notes-#{version}.zip"
   name "Dreamer Notes"
@@ -9,6 +9,9 @@ cask "dreamer-notes" do
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
+
+  # It updates itself from these releases (Updater.swift); Homebrew leaves it to.
+  auto_updates true
 
   app "Dreamer Notes.app"
 
