@@ -1,6 +1,6 @@
 cask "dreamer-notes" do
-  version "2026.12.16"
-  sha256 "1210490c740bb53fc637bf023616f4bedf1f54b390342e2a99c6c347ea8163d5"
+  version "2026.12.16.2"
+  sha256 "984b2dad10e8f938006fbe528b9f143e48c005f32afe49ae8730ccb2fabed7ef"
 
   url "https://github.com/tomzaku/homebrew-dreamer/releases/download/v#{version}/Dreamer-Notes-#{version}.zip"
   name "Dreamer Notes"
