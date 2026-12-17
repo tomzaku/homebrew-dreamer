@@ -1,6 +1,6 @@
 cask "voca" do
-  version "2026.12.17.4"
-  sha256 "47f4cebbc0d128642cdb4feb41a9f34546e59db4f02a4c78da2a139f0ffb0808"
+  version "2026.12.17.5"
+  sha256 "2de0429fca0284287f0549f2b780d31f8b30a76b38c2c281abf4f07737a63353"
 
   url "https://github.com/tomzaku/homebrew-dreamer/releases/download/voca-v#{version}/Voca-#{version}.zip"
   name "Voca"
